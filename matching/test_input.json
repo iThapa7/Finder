@@ -1,0 +1,20 @@
+{
+  "item": {
+    "id": 1,
+    "desc": "red leather wallet",
+    "image": "../uploads/lost_img.jpg",
+    "type": "lost"
+  },
+  "candidates": [
+    {
+      "id": 101,
+      "desc": "red purse with zipper",
+      "image": "../uploads/found1.jpg"
+    },
+    {
+      "id": 102,
+      "desc": "blue coin pouch",
+      "image": "../uploads/found2.jpg"
+    }
+  ]
+}

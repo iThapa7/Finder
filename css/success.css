@@ -1,0 +1,33 @@
+.success-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  background: #f7fff7;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.success-container h2 {
+  color: green;
+}
+
+.success-container p {
+  font-size: 18px;
+  margin: 20px 0;
+}
+
+.success-container button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.success-container button:hover {
+  background-color: #0056b3;
+}
